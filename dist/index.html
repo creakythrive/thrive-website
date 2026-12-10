@@ -550,9 +550,10 @@ footer img.flogo{display:block;width:auto;height:32px;object-fit:contain;margin-
 @media(max-width:860px){.bleed.heroshot img{height:auto}}
 
 .quick{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,90px);padding:clamp(44px,7vh,84px) var(--m) clamp(8px,2vh,24px)}
-.quick h2{font-size:18px;font-weight:400;color:var(--ink-30);letter-spacing:-.012em;margin-bottom:18px}
-.quick ul{list-style:none;border-top:1px solid var(--hair)}
-.quick li{font-size:clamp(18px,1.55vw,22px);line-height:1.35;letter-spacing:-.018em;color:var(--ink);padding:16px 0;border-bottom:1px solid var(--hair);max-width:30em}
+.quick h2{font-size:16px;font-weight:400;color:var(--ink-30);letter-spacing:-.012em;margin-bottom:10px}
+.quick figure{margin:0 0 22px;aspect-ratio:3/2;overflow:hidden}
+.quick figure img{width:100%;height:100%;object-fit:cover;display:block}
+.quick p{font-size:clamp(20px,1.9vw,27px);line-height:1.28;letter-spacing:-.022em;color:var(--ink);max-width:22em}
 @media(max-width:860px){.quick{grid-template-columns:1fr;gap:34px}}
 </style>
 </head><body>
@@ -575,23 +576,17 @@ footer img.flogo{display:block;width:auto;height:32px;object-fit:contain;margin-
   <div><img src="images/home-chambers.webp" alt="Three hyperbaric chambers in a studio: a four-seat chamber, a single-seat chamber and a two-seat chamber" width="1448" height="1086"></div>
 </figure>
 
-<!-- quick answer to the headline's two claims -->
+<!-- quick answer to the headline's two claims: one line and one proof image each -->
 <section class="quick">
   <div>
+    <figure><img src="images/proof-chambers.webp" alt="View through the large acrylic window of a chamber installed in a London tower" loading="lazy"></figure>
     <h2>The chambers</h2>
-    <ul>
-      <li>The only chambers that are both true medical grade and a luxury&nbsp;experience.</li>
-      <li>They are made by a manufacturer certified under Europe&rsquo;s medical device law, and deliver the pressure and oxygen used in the published&nbsp;studies.</li>
-      <li>They look incredible, the seats are comfortable, and large acrylic windows make them feel open and&nbsp;relaxing.</li>
-    </ul>
+    <p>The only chambers that are both true medical grade and a luxury&nbsp;experience.</p>
   </div>
   <div>
+    <figure><img src="images/proof-thrive.webp" alt="David Gumbleton at the Thrive clinic in Bath" loading="lazy"></figure>
     <h2>Buying through Thrive</h2>
-    <ul>
-      <li>We visit your site and show you the chamber in your room before you&nbsp;order.</li>
-      <li>We run our own hyperbaric clinic in Bath and train your&nbsp;operators.</li>
-      <li>We work directly with the factory on finishes, certification and&nbsp;delivery.</li>
-    </ul>
+    <p>You buy from a team that runs its own clinic and works directly with the&nbsp;factory.</p>
   </div>
 </section>
 
