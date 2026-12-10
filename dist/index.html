@@ -552,6 +552,7 @@ footer img.flogo{display:block;width:auto;height:32px;object-fit:contain;margin-
 .quick{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,90px);padding:clamp(44px,7vh,84px) var(--m) clamp(8px,2vh,24px)}
 .quick h2{font-size:16px;font-weight:400;color:var(--ink-30);letter-spacing:-.012em;margin-bottom:10px}
 .quick figure{margin:0 0 22px;aspect-ratio:3/2;overflow:hidden}
+.quick figure .plate{height:100%}
 .quick figure img{width:100%;height:100%;object-fit:cover;display:block}
 .quick p{font-size:clamp(20px,1.9vw,27px);line-height:1.28;letter-spacing:-.022em;color:var(--ink);max-width:22em}
 @media(max-width:860px){.quick{grid-template-columns:1fr;gap:34px}}
@@ -582,7 +583,7 @@ footer img.flogo{display:block;width:auto;height:32px;object-fit:contain;margin-
   <h1>The best way to buy the world&rsquo;s best hyperbaric&nbsp;chambers.</h1>
 </section>
 <figure class="heroproj">
-  <img src="images/hero-project.webp" alt="Single-seat hyperbaric chamber in a copper finish at Triplebond, The BoTree, Marylebone, London" width="1440" height="1440">
+  <div class="plate"><img src="images/hero-project.webp" alt="Single-seat hyperbaric chamber in a copper finish at Triplebond, The BoTree, Marylebone, London" width="1440" height="1440"></div>
   <figcaption class="f-cap"><b>Triplebond at The BoTree</b><i>Marylebone, London &middot; 2026</i></figcaption>
 </figure>
 </div>
@@ -590,12 +591,12 @@ footer img.flogo{display:block;width:auto;height:32px;object-fit:contain;margin-
 <!-- quick answer to the headline's two claims: one line and one proof image each -->
 <section class="quick">
   <div>
-    <figure><img src="images/proof-chambers.webp" alt="View through the large acrylic window of a chamber installed in a London tower" loading="lazy"></figure>
+    <figure><div class="plate"><img src="images/proof-chambers.webp" alt="View through the large acrylic window of a chamber installed in a London tower" loading="lazy"></div></figure>
     <h2>The chambers</h2>
     <p>The only chambers that are both true medical grade and a luxury&nbsp;experience.</p>
   </div>
   <div>
-    <figure><img src="images/proof-thrive.webp" alt="David Gumbleton at the Thrive clinic in Bath" loading="lazy"></figure>
+    <figure><div class="plate"><img src="images/proof-thrive.webp" alt="David Gumbleton at the Thrive clinic in Bath" loading="lazy"></div></figure>
     <h2>Buying through Thrive</h2>
     <p>You buy from a team that runs its own clinic and works directly with the&nbsp;factory.</p>
   </div>
