@@ -544,6 +544,10 @@ nav a.id img{width:auto;height:38px;object-fit:contain}
 
 footer img.flogo{display:block;width:auto;height:38px;object-fit:contain;margin-bottom:18px}
 @media(max-width:860px){footer img.flogo{height:34px}}
+
+.bleed.heroshot img{height:clamp(320px,72vh,780px);object-position:center 54%}
+.bleed.heroshot>div::before,.bleed.heroshot>div::after{display:none}
+@media(max-width:860px){.bleed.heroshot img{height:auto}}
 </style>
 </head><body>
 <nav>
@@ -561,9 +565,8 @@ footer img.flogo{display:block;width:auto;height:38px;object-fit:contain;margin-
   <h1>Hyperbaric chambers for clinics, clubs and private&nbsp;homes</h1>
 </section>
 
-<figure class="bleed">
-  <div><img src="images/hero.jpg" alt="Mediterranean four-seat chamber installed at Brentford FC"></div>
-  <figcaption class="f-cap"><b>Brentford FC</b><i>Mediterranean four-seat, 2.4 ATA &middot; London 2026</i></figcaption>
+<figure class="bleed heroshot">
+  <div><img src="images/home-chambers.webp" alt="Three hyperbaric chambers in a studio: a four-seat chamber, a single-seat chamber and a two-seat chamber" width="1448" height="1086"></div>
 </figure>
 
 <!-- 2 · which one am I. The sector list and the project list said the same
