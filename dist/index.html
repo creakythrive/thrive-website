@@ -555,6 +555,15 @@ footer img.flogo{display:block;width:auto;height:32px;object-fit:contain;margin-
 .quick figure img{width:100%;height:100%;object-fit:cover;display:block}
 .quick p{font-size:clamp(20px,1.9vw,27px);line-height:1.28;letter-spacing:-.022em;color:var(--ink);max-width:22em}
 @media(max-width:860px){.quick{grid-template-columns:1fr;gap:34px}}
+
+.herosplit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,44vw);align-items:center;gap:clamp(20px,3vw,56px);padding-right:var(--m)}
+.herosplit .op{grid-column:1}
+.herosplit .heroproj{grid-column:2}
+.heroproj{margin:0;padding:clamp(18px,3vh,40px) 0}
+.heroproj img{display:block;width:100%;height:auto;max-height:84vh;object-fit:cover;aspect-ratio:1/1}
+.heroproj .f-cap{padding-top:12px}
+.bleed.range{margin-top:clamp(40px,7vh,90px)}
+@media(max-width:860px){.herosplit{grid-template-columns:1fr;padding-right:0;gap:0}.herosplit .heroproj{grid-column:1}.heroproj{padding:0}.heroproj .f-cap{padding:12px var(--m) 0}}
 </style>
 </head><body>
 <nav>
@@ -568,13 +577,15 @@ footer img.flogo{display:block;width:auto;height:32px;object-fit:contain;margin-
   <a class="act navact" href="contact.html">Contact</a>
 </nav>
 <!-- 1 · what it is -->
+<div class="herosplit">
 <section class="op" style="padding:clamp(46px,9vh,110px) var(--m) clamp(24px,4vh,44px)">
   <h1>The best way to buy the world&rsquo;s best hyperbaric&nbsp;chambers.</h1>
 </section>
-
-<figure class="bleed heroshot">
-  <div><img src="images/home-chambers.webp" alt="Three hyperbaric chambers in a studio: a four-seat chamber, a single-seat chamber and a two-seat chamber" width="1448" height="1086"></div>
+<figure class="heroproj">
+  <img src="images/hero-project.webp" alt="Single-seat hyperbaric chamber in a copper finish, installed in a tiled room with plants" width="1440" height="1440">
+  <figcaption class="f-cap"><b>[ project name ]</b><i>[ place ] &middot; [ year ]</i></figcaption>
 </figure>
+</div>
 
 <!-- quick answer to the headline's two claims: one line and one proof image each -->
 <section class="quick">
@@ -589,6 +600,10 @@ footer img.flogo{display:block;width:auto;height:32px;object-fit:contain;margin-
     <p>You buy from a team that runs its own clinic and works directly with the&nbsp;factory.</p>
   </div>
 </section>
+
+<figure class="bleed heroshot range">
+  <div><img src="images/home-chambers.webp" alt="Three hyperbaric chambers in a studio: a four-seat chamber, a single-seat chamber and a two-seat chamber" width="1448" height="1086"></div>
+</figure>
 
 <!-- chambers promo · led by the dose: dissolved oxygen, drawn in the logo's dot language -->
 <section class="chm">
