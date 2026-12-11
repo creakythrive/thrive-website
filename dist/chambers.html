@@ -640,6 +640,13 @@ nav a.id img{width:auto;height:32px;object-fit:contain}
 
 footer img.flogo{display:block;width:auto;height:32px;object-fit:contain;margin-bottom:18px}
 @media(max-width:860px){footer img.flogo{height:28px}}
+
+/* other chambers: side by side, name, line and schedule only */
+.ogrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(26px,3vw,48px) clamp(20px,2.6vw,40px);padding-top:clamp(18px,2.6vh,28px)}
+.others .ch{display:block;padding:0;border-top:0}
+.others .views,.others .sk{display:none}
+@media(max-width:1000px){.ogrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.ogrid{grid-template-columns:1fr}}
 </style></head><body>
 <nav>
   <a class="id" href="index.html"><img src="images/logo-original.png" alt="Thrive Hyperbaric" width="1000" height="279"></a>
@@ -659,13 +666,13 @@ footer img.flogo{display:block;width:auto;height:32px;object-fit:contain;margin-
 </section>
 
 <section class="idx">
-  <a href="#single-seat">Single seat<span>Trojan &middot; Zeugma &middot; Petra &middot; Oyster</span></a>
-  <a href="#two-seats">Two seats<span>Atlantis &middot; Zeugma Panorama</span></a>
-  <a href="#wheelchair">Wheelchair access<span>Matrix 2</span></a>
+  <a href="#single-seat">Single seat<span>Zeugma</span></a>
+  <a href="#two-seats">Two seats<span>Atlantis</span></a>
   <a href="#four-seats">Four seats<span>Mediterranean &middot; Mediterranean Plus</span></a>
   <a href="#multibaric">Hyperbaric and hypobaric<span>Tampa</span></a>
   <a href="#altitude">Altitude<span>Apex</span></a>
-  <a href="#clinical">Four to twelve seats<span>Titan Omega &middot; Titan Square</span></a>
+  <a href="#clinical">Four to twelve seats<span>Titan Square</span></a>
+  <a href="#other">Other chambers<span>Trojan &middot; Petra &middot; Oyster &middot; Zeugma Panorama &middot; Matrix 2 &middot; Titan Omega</span></a>
 </section>
 
 <section class="rng">
@@ -676,38 +683,8 @@ footer img.flogo{display:block;width:auto;height:32px;object-fit:contain;margin-
     <figure class="vmain"><div class="vp"><span>Main view</span></div><figcaption class="f-cap"><i>[ place ], [ year ] &middot; Manufacturer&rsquo;s photograph</i></figcaption></figure>
     </div>
   <div class="chx">
-    <h3>Trojan</h3><p>The lightest system in the range.</p>
-    <dl class="sked"><div><dt>Specified pressure</dt><dd>2.0 or 2.4 ATA &middot; 3.0 ATA medical, EU MDR Class IIb</dd></div><div><dt>Oxygen</dt><dd>95% as inhaled, through a built-in breathing system</dd></div><div><dt>Capacity</dt><dd>One seat</dd></div><div><dt>System weight</dt><dd>442 kg with all equipment</dd></div><div><dt>Chamber envelope</dt><dd>[ length &#215; width &#215; height ]</dd></div><div><dt>Plant envelope</dt><dd>Three cabinets, largest 800 &#215; 450 &#215; 850 mm. Separable, up to 15 m of pipework.</dd></div></dl>
-    <p class="cite"><span class="pend">Photographs &middot; PDF</span><span>Technical pack, on request &middot; <a href="#contact">ask</a></span></p>
-  </div>
-</article><article class="ch">
-  <div class="sk"><span>Sketch to follow</span></div>
-  <div class="views">
-    <figure class="vmain"><div class="vp"><span>Main view</span></div><figcaption class="f-cap"><i>[ place ], [ year ] &middot; Manufacturer&rsquo;s photograph</i></figcaption></figure>
-    </div>
-  <div class="chx">
     <h3>Zeugma</h3><p>Three modules on a 1,988 mm shell. The system most often specified for a consulting room or a private house.</p>
     <dl class="sked"><div><dt>Specified pressure</dt><dd>2.0 or 2.4 ATA &middot; 3.0 ATA medical, EU MDR Class IIb</dd></div><div><dt>Oxygen</dt><dd>95% as inhaled, through a built-in breathing system</dd></div><div><dt>Capacity</dt><dd>One seat</dd></div><div><dt>System weight</dt><dd>1,063 kg with all equipment</dd></div><div><dt>Chamber envelope</dt><dd>1,368 &#215; 1,988 &#215; 1,853 mm</dd></div><div><dt>Plant envelope</dt><dd>Three cabinets, largest 800 &#215; 450 &#215; 850 mm. Separable, up to 15 m of pipework.</dd></div></dl>
-    <p class="cite"><span class="pend">Photographs &middot; PDF</span><span>Technical pack, on request &middot; <a href="#contact">ask</a></span></p>
-  </div>
-</article><article class="ch">
-  <div class="sk"><img src="images/petra-sketch.png" alt="Petra, chamber with its plant"></div>
-  <div class="views">
-    <figure class="vmain"><div class="vp"><span>Main view</span></div><figcaption class="f-cap"><i>[ place ], [ year ] &middot; Manufacturer&rsquo;s photograph</i></figcaption></figure>
-    </div>
-  <div class="chx">
-    <h3>Petra</h3><p>A wider shell at 2,080 mm.</p>
-    <dl class="sked"><div><dt>Specified pressure</dt><dd>2.0 or 2.4 ATA</dd></div><div><dt>Oxygen</dt><dd>95% as inhaled, through a built-in breathing system</dd></div><div><dt>Capacity</dt><dd>One seat</dd></div><div><dt>System weight</dt><dd>1,363 kg with all equipment</dd></div><div><dt>Chamber envelope</dt><dd>1,528 &#215; 2,080 &#215; 1,988 mm</dd></div><div><dt>Plant envelope</dt><dd>Three cabinets, largest 800 &#215; 450 &#215; 850 mm. Separable, up to 15 m of pipework.</dd></div></dl>
-    <p class="cite"><span class="pend">Photographs &middot; PDF</span><span>Technical pack, on request &middot; <a href="#contact">ask</a></span></p>
-  </div>
-</article><article class="ch">
-  <div class="sk"><span>Sketch to follow</span></div>
-  <div class="views">
-    <figure class="vmain"><div class="vp"><span>Main view</span></div><figcaption class="f-cap"><i>[ place ], [ year ] &middot; Manufacturer&rsquo;s photograph</i></figcaption></figure>
-    </div>
-  <div class="chx">
-    <h3>Oyster</h3><p>Shaped around a reclining occupant. At 1,388 mm high it sits below eye level in a room.</p>
-    <dl class="sked"><div><dt>Specified pressure</dt><dd>Hyperbaric, or hyperbaric and hypobaric to specification</dd></div><div><dt>Oxygen</dt><dd>95% as inhaled, through a built-in breathing system</dd></div><div><dt>Capacity</dt><dd>One seat</dd></div><div><dt>System weight</dt><dd>1,670 kg with all equipment</dd></div><div><dt>Chamber envelope</dt><dd>2,834 &#215; 1,751 &#215; 1,388 mm</dd></div><div><dt>Plant envelope</dt><dd>[ n ] cabinets, largest [ mm ]. Separable, up to 15 m of pipework.</dd></div></dl>
     <p class="cite"><span class="pend">Photographs &middot; PDF</span><span>Technical pack, on request &middot; <a href="#contact">ask</a></span></p>
   </div>
 </article></section><section class="grp" id="two-seats"><div class="ghd"><h2>Two seats</h2><span>Hyperbaric</span></div><article class="ch">
@@ -718,26 +695,6 @@ footer img.flogo{display:block;width:auto;height:32px;object-fit:contain;margin-
   <div class="chx">
     <h3>Atlantis</h3><p>Four modules, two seats, in a shorter shell than the length of two single-seat systems.</p>
     <dl class="sked"><div><dt>Specified pressure</dt><dd>2.0 or 2.4 ATA &middot; 3.0 ATA medical, EU MDR Class IIb</dd></div><div><dt>Oxygen</dt><dd>95% as inhaled, through a built-in breathing system</dd></div><div><dt>Capacity</dt><dd>Two seats</dd></div><div><dt>System weight</dt><dd>1,785 kg with all equipment</dd></div><div><dt>Chamber envelope</dt><dd>2,218 &#215; 1,988 &#215; 1,853 mm</dd></div><div><dt>Plant envelope</dt><dd>Three cabinets, largest 800 &#215; 450 &#215; 850 mm. Separable, up to 15 m of pipework.</dd></div></dl>
-    <p class="cite"><span class="pend">Photographs &middot; PDF</span><span>Technical pack, on request &middot; <a href="#contact">ask</a></span></p>
-  </div>
-</article><article class="ch">
-  <div class="sk"><span>Sketch to follow</span></div>
-  <div class="views">
-    <figure class="vmain"><div class="vp"><span>Main view</span></div><figcaption class="f-cap"><i>[ place ], [ year ] &middot; Manufacturer&rsquo;s photograph</i></figcaption></figure>
-    </div>
-  <div class="chx">
-    <h3>Zeugma Panorama</h3><p>Six acrylic windows. Chosen for rooms where the chamber is on view.</p>
-    <dl class="sked"><div><dt>Specified pressure</dt><dd>2.0 or 2.4 ATA</dd></div><div><dt>Oxygen</dt><dd>95% as inhaled, through a built-in breathing system</dd></div><div><dt>Capacity</dt><dd>Two seats</dd></div><div><dt>System weight</dt><dd>[ kg ]</dd></div><div><dt>Chamber envelope</dt><dd>[ length &#215; width &#215; height ]</dd></div><div><dt>Plant envelope</dt><dd>[ n ] cabinets, largest [ mm ]. Separable, up to 15 m of pipework.</dd></div></dl>
-    <p class="cite"><span class="pend">Photographs &middot; PDF</span><span>Technical pack, on request &middot; <a href="#contact">ask</a></span></p>
-  </div>
-</article></section><section class="grp" id="wheelchair"><div class="ghd"><h2>Wheelchair access</h2><span>Hyperbaric</span></div><article class="ch">
-  <div class="sk"><span>Sketch to follow</span></div>
-  <div class="views">
-    <figure class="vmain"><div class="vp"><span>Main view</span></div><figcaption class="f-cap"><i>[ place ], [ year ] &middot; Manufacturer&rsquo;s photograph</i></figcaption></figure>
-    </div>
-  <div class="chx">
-    <h3>Matrix 2</h3><p>A squared shell with a ramp and a full-height door, so a wheelchair goes in without a transfer. Two seats, and both occupants receive oxygen.</p>
-    <dl class="sked"><div><dt>Specified pressure</dt><dd>2.0, 2.4 or 3.0 ATA</dd></div><div><dt>Oxygen</dt><dd>95% as inhaled, through a built-in breathing system</dd></div><div><dt>Capacity</dt><dd>Two seats</dd></div><div><dt>System weight</dt><dd>1,812 to 1,967 kg with all equipment</dd></div><div><dt>Chamber envelope</dt><dd>[ length &#215; width &#215; height ]</dd></div><div><dt>Plant envelope</dt><dd>[ n ] cabinets, largest [ mm ]. Separable, up to 15 m of pipework.</dd></div></dl>
     <p class="cite"><span class="pend">Photographs &middot; PDF</span><span>Technical pack, on request &middot; <a href="#contact">ask</a></span></p>
   </div>
 </article></section><section class="grp" id="four-seats"><div class="ghd"><h2>Four seats</h2><span>Hyperbaric multiplace</span></div><article class="ch">
@@ -786,8 +743,29 @@ footer img.flogo{display:block;width:auto;height:32px;object-fit:contain;margin-
     <figure class="vmain"><div class="vp"><span>Main view</span></div><figcaption class="f-cap"><i>[ place ], [ year ] &middot; Manufacturer&rsquo;s photograph</i></figcaption></figure>
     </div>
   <div class="chx">
-    <h3>Titan Omega</h3><p>A cylindrical multiplace to 6.0 ATA with a two-seat attendant lock. The system specified for hospital tenders.</p>
+    <h3>Titan Square</h3><p>The same capacities in a rectangular shell, where the room suits a square plan.</p>
     <dl class="sked"><div><dt>Specified pressure</dt><dd>6.0 ATA</dd></div><div><dt>Oxygen</dt><dd>95% as inhaled, through a built-in breathing system</dd></div><div><dt>Capacity</dt><dd>4+2 to 12+2 seats</dd></div><div><dt>System weight</dt><dd>[ kg ]</dd></div><div><dt>Chamber envelope</dt><dd>[ length &#215; width &#215; height ]</dd></div><div><dt>Plant envelope</dt><dd>[ n ] cabinets, largest [ mm ]. Separable, up to 15 m of pipework.</dd></div></dl>
+    <p class="cite"><span class="pend">Photographs &middot; PDF</span><span>Technical pack, on request &middot; <a href="#contact">ask</a></span></p>
+  </div>
+</article></section>
+<section class="grp others" id="other"><div class="ghd"><h2>Other chambers</h2></div><div class="ogrid"><article class="ch">
+  <div class="sk"><span>Sketch to follow</span></div>
+  <div class="views">
+    <figure class="vmain"><div class="vp"><span>Main view</span></div><figcaption class="f-cap"><i>[ place ], [ year ] &middot; Manufacturer&rsquo;s photograph</i></figcaption></figure>
+    </div>
+  <div class="chx">
+    <h3>Trojan</h3><p>The lightest system in the range.</p>
+    <dl class="sked"><div><dt>Specified pressure</dt><dd>2.0 or 2.4 ATA &middot; 3.0 ATA medical, EU MDR Class IIb</dd></div><div><dt>Oxygen</dt><dd>95% as inhaled, through a built-in breathing system</dd></div><div><dt>Capacity</dt><dd>One seat</dd></div><div><dt>System weight</dt><dd>442 kg with all equipment</dd></div><div><dt>Chamber envelope</dt><dd>[ length &#215; width &#215; height ]</dd></div><div><dt>Plant envelope</dt><dd>Three cabinets, largest 800 &#215; 450 &#215; 850 mm. Separable, up to 15 m of pipework.</dd></div></dl>
+    <p class="cite"><span class="pend">Photographs &middot; PDF</span><span>Technical pack, on request &middot; <a href="#contact">ask</a></span></p>
+  </div>
+</article><article class="ch">
+  <div class="sk"><img src="images/petra-sketch.png" alt="Petra, chamber with its plant"></div>
+  <div class="views">
+    <figure class="vmain"><div class="vp"><span>Main view</span></div><figcaption class="f-cap"><i>[ place ], [ year ] &middot; Manufacturer&rsquo;s photograph</i></figcaption></figure>
+    </div>
+  <div class="chx">
+    <h3>Petra</h3><p>A wider shell at 2,080 mm.</p>
+    <dl class="sked"><div><dt>Specified pressure</dt><dd>2.0 or 2.4 ATA</dd></div><div><dt>Oxygen</dt><dd>95% as inhaled, through a built-in breathing system</dd></div><div><dt>Capacity</dt><dd>One seat</dd></div><div><dt>System weight</dt><dd>1,363 kg with all equipment</dd></div><div><dt>Chamber envelope</dt><dd>1,528 &#215; 2,080 &#215; 1,988 mm</dd></div><div><dt>Plant envelope</dt><dd>Three cabinets, largest 800 &#215; 450 &#215; 850 mm. Separable, up to 15 m of pipework.</dd></div></dl>
     <p class="cite"><span class="pend">Photographs &middot; PDF</span><span>Technical pack, on request &middot; <a href="#contact">ask</a></span></p>
   </div>
 </article><article class="ch">
@@ -796,11 +774,41 @@ footer img.flogo{display:block;width:auto;height:32px;object-fit:contain;margin-
     <figure class="vmain"><div class="vp"><span>Main view</span></div><figcaption class="f-cap"><i>[ place ], [ year ] &middot; Manufacturer&rsquo;s photograph</i></figcaption></figure>
     </div>
   <div class="chx">
-    <h3>Titan Square</h3><p>The same capacities in a rectangular shell, where the room suits a square plan.</p>
+    <h3>Oyster</h3><p>Shaped around a reclining occupant. At 1,388 mm high it sits below eye level in a room.</p>
+    <dl class="sked"><div><dt>Specified pressure</dt><dd>Hyperbaric, or hyperbaric and hypobaric to specification</dd></div><div><dt>Oxygen</dt><dd>95% as inhaled, through a built-in breathing system</dd></div><div><dt>Capacity</dt><dd>One seat</dd></div><div><dt>System weight</dt><dd>1,670 kg with all equipment</dd></div><div><dt>Chamber envelope</dt><dd>2,834 &#215; 1,751 &#215; 1,388 mm</dd></div><div><dt>Plant envelope</dt><dd>[ n ] cabinets, largest [ mm ]. Separable, up to 15 m of pipework.</dd></div></dl>
+    <p class="cite"><span class="pend">Photographs &middot; PDF</span><span>Technical pack, on request &middot; <a href="#contact">ask</a></span></p>
+  </div>
+</article><article class="ch">
+  <div class="sk"><span>Sketch to follow</span></div>
+  <div class="views">
+    <figure class="vmain"><div class="vp"><span>Main view</span></div><figcaption class="f-cap"><i>[ place ], [ year ] &middot; Manufacturer&rsquo;s photograph</i></figcaption></figure>
+    </div>
+  <div class="chx">
+    <h3>Zeugma Panorama</h3><p>Six acrylic windows. Chosen for rooms where the chamber is on view.</p>
+    <dl class="sked"><div><dt>Specified pressure</dt><dd>2.0 or 2.4 ATA</dd></div><div><dt>Oxygen</dt><dd>95% as inhaled, through a built-in breathing system</dd></div><div><dt>Capacity</dt><dd>Two seats</dd></div><div><dt>System weight</dt><dd>[ kg ]</dd></div><div><dt>Chamber envelope</dt><dd>[ length &#215; width &#215; height ]</dd></div><div><dt>Plant envelope</dt><dd>[ n ] cabinets, largest [ mm ]. Separable, up to 15 m of pipework.</dd></div></dl>
+    <p class="cite"><span class="pend">Photographs &middot; PDF</span><span>Technical pack, on request &middot; <a href="#contact">ask</a></span></p>
+  </div>
+</article><article class="ch">
+  <div class="sk"><span>Sketch to follow</span></div>
+  <div class="views">
+    <figure class="vmain"><div class="vp"><span>Main view</span></div><figcaption class="f-cap"><i>[ place ], [ year ] &middot; Manufacturer&rsquo;s photograph</i></figcaption></figure>
+    </div>
+  <div class="chx">
+    <h3>Matrix 2</h3><p>A squared shell with a ramp and a full-height door, so a wheelchair goes in without a transfer. Two seats, and both occupants receive oxygen.</p>
+    <dl class="sked"><div><dt>Specified pressure</dt><dd>2.0, 2.4 or 3.0 ATA</dd></div><div><dt>Oxygen</dt><dd>95% as inhaled, through a built-in breathing system</dd></div><div><dt>Capacity</dt><dd>Two seats</dd></div><div><dt>System weight</dt><dd>1,812 to 1,967 kg with all equipment</dd></div><div><dt>Chamber envelope</dt><dd>[ length &#215; width &#215; height ]</dd></div><div><dt>Plant envelope</dt><dd>[ n ] cabinets, largest [ mm ]. Separable, up to 15 m of pipework.</dd></div></dl>
+    <p class="cite"><span class="pend">Photographs &middot; PDF</span><span>Technical pack, on request &middot; <a href="#contact">ask</a></span></p>
+  </div>
+</article><article class="ch">
+  <div class="sk"><span>Sketch to follow</span></div>
+  <div class="views">
+    <figure class="vmain"><div class="vp"><span>Main view</span></div><figcaption class="f-cap"><i>[ place ], [ year ] &middot; Manufacturer&rsquo;s photograph</i></figcaption></figure>
+    </div>
+  <div class="chx">
+    <h3>Titan Omega</h3><p>A cylindrical multiplace to 6.0 ATA with a two-seat attendant lock. The system specified for hospital tenders.</p>
     <dl class="sked"><div><dt>Specified pressure</dt><dd>6.0 ATA</dd></div><div><dt>Oxygen</dt><dd>95% as inhaled, through a built-in breathing system</dd></div><div><dt>Capacity</dt><dd>4+2 to 12+2 seats</dd></div><div><dt>System weight</dt><dd>[ kg ]</dd></div><div><dt>Chamber envelope</dt><dd>[ length &#215; width &#215; height ]</dd></div><div><dt>Plant envelope</dt><dd>[ n ] cabinets, largest [ mm ]. Separable, up to 15 m of pipework.</dd></div></dl>
     <p class="cite"><span class="pend">Photographs &middot; PDF</span><span>Technical pack, on request &middot; <a href="#contact">ask</a></span></p>
   </div>
-</article></section>
+</article></div></section>
 </section>
 
 <section class="plant">
