@@ -617,18 +617,14 @@ section.dkband .go:hover,section.dkband .cta a:hover{border-bottom-color:var(--l
    namespaced .idx so it cannot collide with base.html's .pl. Seven rows,
    not thirteen: the group is the typology and the models are its members,
    which is the argument the page makes anyway. */
-.idx{padding:0 var(--m) clamp(34px,5.5vh,64px)}
-.idx a{display:block;padding:15px 0;font-size:clamp(19px,2.05vw,27px);
-  font-weight:400;letter-spacing:-.028em;line-height:1.28;
-  transition:background .3s ease;margin:0 calc(var(--m) * -1);
-  padding-left:var(--m);padding-right:var(--m)}
-.idx a span{color:var(--ink-30);font-size:.66em;letter-spacing:-.01em;margin-left:.7em}
-.idx a:hover{background:linear-gradient(108deg,
-  rgba(255,255,255,.96) 0%, rgba(255,255,255,.70) 30%, rgba(255,255,255,.16) 62%, rgba(255,255,255,0) 92%)}
+.idx{padding:0 var(--m) clamp(34px,5.5vh,64px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+  border-top:1px solid var(--hair);margin:0 var(--m) clamp(34px,5.5vh,64px);padding:0}
+.idx a{display:block;padding:14px 18px 14px 0;border-bottom:1px solid var(--hair);font-size:16.5px;line-height:1.35;color:var(--ink);text-decoration:none}
+.idx a span{display:block;font-size:13.5px;color:var(--ink-30);margin-bottom:3px}
+.idx a:hover{color:var(--ink-50)}
 @media(max-width:860px){
-  .idx{padding:0 var(--m) 26px}
-  .idx a{padding:13px var(--m);line-height:1.25}
-  .idx a span{display:block;margin-left:0;margin-top:4px;font-size:14px}
+  .idx{grid-template-columns:1fr 1fr}
+  .idx a{padding:12px 12px 12px 0}
 }
 .pend{color:var(--ink-30)}
 
@@ -650,6 +646,9 @@ footer img.flogo{display:block;width:auto;height:32px;object-fit:contain;margin-
 .ogrid{row-gap:clamp(22px,3vh,34px)}
 @media(max-width:1000px){.ogrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.ogrid{grid-template-columns:1fr}}
+
+.oph{aspect-ratio:4/3;overflow:hidden;margin-bottom:12px;background:#E9EBEC}
+.oph img{width:100%;height:100%;object-fit:cover;display:block}
 </style></head><body>
 <nav>
   <a class="id" href="index.html"><img src="images/logo-original.png" alt="Thrive Hyperbaric" width="1000" height="279"></a>
@@ -669,13 +668,13 @@ footer img.flogo{display:block;width:auto;height:32px;object-fit:contain;margin-
 </section>
 
 <section class="idx">
-  <a href="#single-seat">Single seat<span>Zeugma</span></a>
-  <a href="#two-seats">Two seats<span>Atlantis</span></a>
-  <a href="#four-seats">Four seats<span>Mediterranean &middot; Mediterranean Plus</span></a>
-  <a href="#multibaric">Hyperbaric and hypobaric<span>Tampa</span></a>
-  <a href="#altitude">Altitude<span>Apex</span></a>
-  <a href="#clinical">Four to twelve seats<span>Titan Square</span></a>
-  <a href="#other">Other chambers<span>Trojan &middot; Petra &middot; Oyster &middot; Zeugma Panorama &middot; Matrix 2 &middot; Titan Omega</span></a>
+  <a href="#single-seat"><span>One seat</span>Zeugma</a>
+  <a href="#two-seats"><span>Two seats</span>Atlantis</a>
+  <a href="#four-seats"><span>Four seats</span>Mediterranean, Mediterranean Plus</a>
+  <a href="#clinical"><span>Four to twelve seats</span>Titan Square</a>
+  <a href="#multibaric"><span>Hyperbaric and hypobaric</span>Tampa</a>
+  <a href="#altitude"><span>Altitude</span>Apex</a>
+  <a href="#other"><span>Other chambers</span>Trojan, Petra, Oyster and more</a>
 </section>
 
 <section class="rng">
@@ -757,7 +756,7 @@ footer img.flogo{display:block;width:auto;height:32px;object-fit:contain;margin-
     <figure class="vmain"><div class="vp"><span>Main view</span></div><figcaption class="f-cap"><i>[ place ], [ year ] &middot; Manufacturer&rsquo;s photograph</i></figcaption></figure>
     </div>
   <div class="chx">
-    <h3>Trojan</h3><p>The lightest system in the range.</p>
+    <div class="oph"><img src="images/other-trojan.webp" alt="Trojan single-seat lying-down chamber" loading="lazy" style="object-position:center"></div><h3>Trojan</h3><p>The lightest system in the range.</p>
     <dl class="sked"><div><dt>Specified pressure</dt><dd>2.0 or 2.4 ATA &middot; 3.0 ATA medical, EU MDR Class IIb</dd></div><div><dt>Oxygen</dt><dd>95% as inhaled, through a built-in breathing system</dd></div><div><dt>Capacity</dt><dd>One seat</dd></div><div><dt>System weight</dt><dd>442 kg with all equipment</dd></div><div><dt>Chamber envelope</dt><dd>[ length &#215; width &#215; height ]</dd></div><div><dt>Plant envelope</dt><dd>Three cabinets, largest 800 &#215; 450 &#215; 850 mm. Separable, up to 15 m of pipework.</dd></div></dl>
     <p class="cite"><span class="pend">Photographs &middot; PDF</span><span>Technical pack, on request &middot; <a href="#contact">ask</a></span></p>
   </div>
@@ -767,7 +766,7 @@ footer img.flogo{display:block;width:auto;height:32px;object-fit:contain;margin-
     <figure class="vmain"><div class="vp"><span>Main view</span></div><figcaption class="f-cap"><i>[ place ], [ year ] &middot; Manufacturer&rsquo;s photograph</i></figcaption></figure>
     </div>
   <div class="chx">
-    <h3>Petra</h3><p>A wider shell at 2,080 mm.</p>
+    <div class="oph"><img src="images/other-petra.webp" alt="Petra single-seat chamber with a seated occupant" loading="lazy" style="object-position:center 40%"></div><h3>Petra</h3><p>A wider shell at 2,080 mm.</p>
     <dl class="sked"><div><dt>Specified pressure</dt><dd>2.0 or 2.4 ATA</dd></div><div><dt>Oxygen</dt><dd>95% as inhaled, through a built-in breathing system</dd></div><div><dt>Capacity</dt><dd>One seat</dd></div><div><dt>System weight</dt><dd>1,363 kg with all equipment</dd></div><div><dt>Chamber envelope</dt><dd>1,528 &#215; 2,080 &#215; 1,988 mm</dd></div><div><dt>Plant envelope</dt><dd>Three cabinets, largest 800 &#215; 450 &#215; 850 mm. Separable, up to 15 m of pipework.</dd></div></dl>
     <p class="cite"><span class="pend">Photographs &middot; PDF</span><span>Technical pack, on request &middot; <a href="#contact">ask</a></span></p>
   </div>
@@ -777,7 +776,7 @@ footer img.flogo{display:block;width:auto;height:32px;object-fit:contain;margin-
     <figure class="vmain"><div class="vp"><span>Main view</span></div><figcaption class="f-cap"><i>[ place ], [ year ] &middot; Manufacturer&rsquo;s photograph</i></figcaption></figure>
     </div>
   <div class="chx">
-    <h3>Oyster</h3><p>Shaped around a reclining occupant. At 1,388 mm high it sits below eye level in a room.</p>
+    <div class="oph"><img src="images/other-oyster.webp" alt="Oyster chamber with its lid open, beside its control console" loading="lazy" style="object-position:center"></div><h3>Oyster</h3><p>Shaped around a reclining occupant. At 1,388 mm high it sits below eye level in a room.</p>
     <dl class="sked"><div><dt>Specified pressure</dt><dd>Hyperbaric, or hyperbaric and hypobaric to specification</dd></div><div><dt>Oxygen</dt><dd>95% as inhaled, through a built-in breathing system</dd></div><div><dt>Capacity</dt><dd>One seat</dd></div><div><dt>System weight</dt><dd>1,670 kg with all equipment</dd></div><div><dt>Chamber envelope</dt><dd>2,834 &#215; 1,751 &#215; 1,388 mm</dd></div><div><dt>Plant envelope</dt><dd>[ n ] cabinets, largest [ mm ]. Separable, up to 15 m of pipework.</dd></div></dl>
     <p class="cite"><span class="pend">Photographs &middot; PDF</span><span>Technical pack, on request &middot; <a href="#contact">ask</a></span></p>
   </div>
@@ -787,7 +786,7 @@ footer img.flogo{display:block;width:auto;height:32px;object-fit:contain;margin-
     <figure class="vmain"><div class="vp"><span>Main view</span></div><figcaption class="f-cap"><i>[ place ], [ year ] &middot; Manufacturer&rsquo;s photograph</i></figcaption></figure>
     </div>
   <div class="chx">
-    <h3>Zeugma Panorama</h3><p>Six acrylic windows. Chosen for rooms where the chamber is on view.</p>
+    <div class="oph"><img src="images/other-zeugma-panorama.webp" alt="Zeugma Panorama two-seat chamber with six windows" loading="lazy" style="object-position:center"></div><h3>Zeugma Panorama</h3><p>Six acrylic windows. Chosen for rooms where the chamber is on view.</p>
     <dl class="sked"><div><dt>Specified pressure</dt><dd>2.0 or 2.4 ATA</dd></div><div><dt>Oxygen</dt><dd>95% as inhaled, through a built-in breathing system</dd></div><div><dt>Capacity</dt><dd>Two seats</dd></div><div><dt>System weight</dt><dd>[ kg ]</dd></div><div><dt>Chamber envelope</dt><dd>[ length &#215; width &#215; height ]</dd></div><div><dt>Plant envelope</dt><dd>[ n ] cabinets, largest [ mm ]. Separable, up to 15 m of pipework.</dd></div></dl>
     <p class="cite"><span class="pend">Photographs &middot; PDF</span><span>Technical pack, on request &middot; <a href="#contact">ask</a></span></p>
   </div>
@@ -797,7 +796,7 @@ footer img.flogo{display:block;width:auto;height:32px;object-fit:contain;margin-
     <figure class="vmain"><div class="vp"><span>Main view</span></div><figcaption class="f-cap"><i>[ place ], [ year ] &middot; Manufacturer&rsquo;s photograph</i></figcaption></figure>
     </div>
   <div class="chx">
-    <h3>Matrix 2</h3><p>A squared shell with a ramp and a full-height door, so a wheelchair goes in without a transfer. Two seats, and both occupants receive oxygen.</p>
+    <div class="oph"><img src="images/other-matrix-2.webp" alt="Matrix chamber with its ramp and full-height door" loading="lazy" style="object-position:center"></div><h3>Matrix 2</h3><p>A squared shell with a ramp and a full-height door, so a wheelchair goes in without a transfer. Two seats, and both occupants receive oxygen.</p>
     <dl class="sked"><div><dt>Specified pressure</dt><dd>2.0, 2.4 or 3.0 ATA</dd></div><div><dt>Oxygen</dt><dd>95% as inhaled, through a built-in breathing system</dd></div><div><dt>Capacity</dt><dd>Two seats</dd></div><div><dt>System weight</dt><dd>1,812 to 1,967 kg with all equipment</dd></div><div><dt>Chamber envelope</dt><dd>[ length &#215; width &#215; height ]</dd></div><div><dt>Plant envelope</dt><dd>[ n ] cabinets, largest [ mm ]. Separable, up to 15 m of pipework.</dd></div></dl>
     <p class="cite"><span class="pend">Photographs &middot; PDF</span><span>Technical pack, on request &middot; <a href="#contact">ask</a></span></p>
   </div>
@@ -807,7 +806,7 @@ footer img.flogo{display:block;width:auto;height:32px;object-fit:contain;margin-
     <figure class="vmain"><div class="vp"><span>Main view</span></div><figcaption class="f-cap"><i>[ place ], [ year ] &middot; Manufacturer&rsquo;s photograph</i></figcaption></figure>
     </div>
   <div class="chx">
-    <h3>Titan Omega</h3><p>A cylindrical multiplace to 6.0 ATA with a two-seat attendant lock. The system specified for hospital tenders.</p>
+    <div class="oph"><img src="images/other-titan-omega.webp" alt="Titan Omega cylindrical multiplace chamber" loading="lazy" style="object-position:82% center"></div><h3>Titan Omega</h3><p>A cylindrical multiplace to 6.0 ATA with a two-seat attendant lock. The system specified for hospital tenders.</p>
     <dl class="sked"><div><dt>Specified pressure</dt><dd>6.0 ATA</dd></div><div><dt>Oxygen</dt><dd>95% as inhaled, through a built-in breathing system</dd></div><div><dt>Capacity</dt><dd>4+2 to 12+2 seats</dd></div><div><dt>System weight</dt><dd>[ kg ]</dd></div><div><dt>Chamber envelope</dt><dd>[ length &#215; width &#215; height ]</dd></div><div><dt>Plant envelope</dt><dd>[ n ] cabinets, largest [ mm ]. Separable, up to 15 m of pipework.</dd></div></dl>
     <p class="cite"><span class="pend">Photographs &middot; PDF</span><span>Technical pack, on request &middot; <a href="#contact">ask</a></span></p>
   </div>
@@ -828,55 +827,6 @@ footer img.flogo{display:block;width:auto;height:32px;object-fit:contain;margin-
       <p>The figures on each system are the envelope: enough to put the right shape on a plan. Loading, heat, ventilation, supply and the installation route are in the technical pack. We send it on request.</p>
     </div>
   </div>
-</section>
-
-<section class="scale">
-  <div class="lb">The range at one scale<i>Chamber envelope</i></div>
-  <div class="scaled"><svg viewBox="-20 0 20932 5700" xmlns="http://www.w3.org/2000/svg" role="img"
- aria-label="Chamber envelopes across the range, drawn to one scale">
-<rect x="0" y="212" width="1368" height="1988" stroke="currentColor" fill="none" stroke-width="3.4" vector-effect="non-scaling-stroke"/>
-<text x="0" y="2530" class="pn">Zeugma</text>
-<text x="0" y="2770" class="pd">1,368 &#215; 1,988</text>
-<rect x="1928" y="120" width="1528" height="2080" stroke="currentColor" fill="none" stroke-width="3.4" vector-effect="non-scaling-stroke"/>
-<text x="1928" y="2530" class="pn">Petra</text>
-<text x="1928" y="2770" class="pd">1,528 &#215; 2,080</text>
-<rect x="4016" y="212" width="2218" height="1988" stroke="currentColor" fill="none" stroke-width="3.4" vector-effect="non-scaling-stroke"/>
-<text x="4016" y="2530" class="pn">Atlantis</text>
-<text x="4016" y="2770" class="pd">2,218 &#215; 1,988</text>
-<rect x="6794" y="1052" width="2284" height="1148" stroke="currentColor" fill="none" stroke-width="3.4" vector-effect="non-scaling-stroke"/>
-<text x="6794" y="2530" class="pn">Apex</text>
-<text x="6794" y="2770" class="pd">2,284 &#215; 1,148</text>
-<rect x="9638" y="449" width="2834" height="1751" stroke="currentColor" fill="none" stroke-width="3.4" vector-effect="non-scaling-stroke"/>
-<text x="9638" y="2530" class="pn">Oyster</text>
-<text x="9638" y="2770" class="pd">2,834 &#215; 1,751</text>
-<rect x="13032" y="212" width="3220" height="1988" stroke="currentColor" fill="none" stroke-width="3.4" vector-effect="non-scaling-stroke"/>
-<text x="13032" y="2530" class="pn">Mediterranean</text>
-<text x="13032" y="2770" class="pd">3,220 &#215; 1,988</text>
-<rect x="16812" y="212" width="4080" height="1988" stroke="currentColor" fill="none" stroke-width="3.4" vector-effect="non-scaling-stroke"/>
-<text x="16812" y="2530" class="pn">Mediterranean Plus</text>
-<text x="16812" y="2770" class="pd">4,080 &#215; 1,988</text>
-<rect x="0" y="3300" width="1700" height="1700" stroke="currentColor" fill="none" stroke-width="2" stroke-opacity=".38" vector-effect="non-scaling-stroke"/>
-<text x="0" y="5330" class="pn">Trojan</text>
-<text x="0" y="5570" class="pd">to confirm</text>
-<rect x="2750" y="3300" width="1700" height="1700" stroke="currentColor" fill="none" stroke-width="2" stroke-opacity=".38" vector-effect="non-scaling-stroke"/>
-<text x="2750" y="5330" class="pn">Zeugma Panorama</text>
-<text x="2750" y="5570" class="pd">to confirm</text>
-<rect x="5500" y="3300" width="1700" height="1700" stroke="currentColor" fill="none" stroke-width="2" stroke-opacity=".38" vector-effect="non-scaling-stroke"/>
-<text x="5500" y="5330" class="pn">Matrix 2</text>
-<text x="5500" y="5570" class="pd">to confirm</text>
-<rect x="8250" y="3300" width="1700" height="1700" stroke="currentColor" fill="none" stroke-width="2" stroke-opacity=".38" vector-effect="non-scaling-stroke"/>
-<text x="8250" y="5330" class="pn">Tampa</text>
-<text x="8250" y="5570" class="pd">to confirm</text>
-<rect x="11000" y="3300" width="1700" height="1700" stroke="currentColor" fill="none" stroke-width="2" stroke-opacity=".38" vector-effect="non-scaling-stroke"/>
-<text x="11000" y="5330" class="pn">Titan Omega</text>
-<text x="11000" y="5570" class="pd">to confirm</text>
-<rect x="13750" y="3300" width="1700" height="1700" stroke="currentColor" fill="none" stroke-width="2" stroke-opacity=".38" vector-effect="non-scaling-stroke"/>
-<text x="13750" y="5330" class="pn">Titan Square</text>
-<text x="13750" y="5570" class="pd">to confirm</text>
-<path d="M0 900 H1000 M0 790 V1010 M1000 790 V1010" stroke="currentColor" fill="none" stroke-width="2" vector-effect="non-scaling-stroke"/>
-<text x="1150" y="965" class="pd">1 m</text>
-</svg></div>
-  <p class="scnote">Chamber envelope in plan, from the manufacturer&rsquo;s dimension drawings. The Mediterranean Plus is derived: the Mediterranean with one further 860 mm module. Plant is not shown, and is sited separately. The lighter outlines are systems whose drawings we do not yet hold.</p>
 </section>
 
 <div class="rec-line" id="contact">
