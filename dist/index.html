@@ -567,6 +567,40 @@ footer img.flogo{display:block;width:auto;height:32px;object-fit:contain;margin-
 .heroproj .f-cap{padding-top:12px}
 .bleed.range{margin-top:clamp(40px,7vh,90px)}
 @media(max-width:860px){.herosplit{grid-template-columns:1fr;padding-right:0;gap:0}.herosplit .heroproj{grid-column:1}.heroproj{padding:0}.heroproj .f-cap{padding:12px var(--m) 0}}
+
+/* home lower half: concise routes to the sub pages */
+.bleed.range{margin-top:clamp(40px,7vh,90px)}
+.chm.pick{padding-top:clamp(30px,5vh,56px)}
+.chm.pick .lb{color:var(--ink);margin-bottom:clamp(20px,3vh,34px)}
+.seats{border-top:1px solid var(--hair)}
+.seats a{display:grid;grid-template-columns:minmax(150px,.3fr) 1fr auto;gap:clamp(14px,2.4vw,32px);
+  align-items:baseline;padding:clamp(16px,2.2vh,22px) 0;border-bottom:1px solid var(--hair);text-decoration:none}
+.seats b{font-weight:400;font-size:clamp(20px,1.9vw,27px);letter-spacing:-.024em;color:var(--ink)}
+.seats i{font-style:normal;font-size:16.5px;color:var(--ink-50)}
+.seats span{font-size:20px;color:var(--ink-30);transition:transform .25s ease,color .25s ease}
+.seats a:hover span{transform:translateX(6px);color:var(--ink)}
+.seats a:hover b{color:var(--ink-50)}
+.chm.pick .cta{display:flex;gap:28px;align-items:center;flex-wrap:wrap;margin-top:clamp(26px,4vh,40px)}
+.chm.pick .cta .act,.chm.pick .cta .go{margin-top:0}
+.field.three .fi{grid-column:span 4}
+.field.three .fi .im{aspect-ratio:4/5}
+.more{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,64px);
+  padding:clamp(40px,7vh,84px) var(--m);border-top:1px solid var(--hair)}
+.more a{display:block;text-decoration:none}
+.more b{display:block;font-weight:400;font-size:15px;color:var(--ink-30);margin-bottom:10px}
+.more p{font-size:clamp(19px,1.7vw,24px);line-height:1.3;letter-spacing:-.022em;color:var(--ink);max-width:22em}
+.more .go{margin-top:16px}
+.more a:hover .go{border-color:var(--ink)}
+.fin.solo{grid-template-columns:minmax(0,1fr);border-top:1px solid var(--hair);padding-top:clamp(48px,8vh,96px);padding-bottom:clamp(56px,9vh,110px)}
+.fin.solo .finrow{margin-top:clamp(20px,3vw,32px);max-width:760px}
+.fin.solo .fintx{min-width:0;grid-column:1}
+@media(max-width:860px){
+  .seats a{grid-template-columns:1fr auto;row-gap:2px}
+  .seats i{grid-column:1;grid-row:2}
+  .seats span{grid-row:1/3;align-self:center}
+  .field.three .fi{grid-column:1/-1}
+  .more{grid-template-columns:1fr;gap:34px}
+}
 </style>
 </head><body>
 <nav>
@@ -574,7 +608,7 @@ footer img.flogo{display:block;width:auto;height:32px;object-fit:contain;margin-
   <div class="set">
     <span class="ni"><a href="chambers.html">Chambers</a></span>
     <span class="ni"><a href="clinic.html">Clinic</a></span>
-    <span class="ni"><a href="notes.html">Research</a></span>
+    <span class="ni"><a href="notes.html">Learn</a></span>
     <span class="ni"><a href="practice.html">About</a></span>
     <span class="ni"><a href="projects.html">Projects</a></span></div>
   <a class="act navact" href="contact.html">Contact</a>
@@ -611,174 +645,59 @@ footer img.flogo{display:block;width:auto;height:32px;object-fit:contain;margin-
   <div><img src="images/home-chambers.webp" alt="Three hyperbaric chambers in a studio: a four-seat chamber, a single-seat chamber and a two-seat chamber" width="1448" height="1086"></div>
 </figure>
 
-<!-- chambers promo · led by the dose: dissolved oxygen, drawn in the logo's dot language -->
-<section class="chm">
-  <div class="lb">Chambers<i>Medical and wellness builds</i></div>
-  <div class="chbody">
-    <figure class="chfig">
-      <svg viewBox="0 0 460 290" role="img" aria-label="Dissolved oxygen in plasma: about 0.3 ml per 100 ml breathing air at sea level, around 5 ml at 2.4 ATA on a built-in breathing system" style="display:block;width:100%;height:auto;color:var(--ink)">
-        <circle cx="115" cy="112" r="92" fill="none" stroke="currentColor" stroke-opacity=".18" stroke-width="1"/>
-        <circle cx="345" cy="112" r="92" fill="none" stroke="currentColor" stroke-opacity=".18" stroke-width="1"/>
-        <circle cx="87.8" cy="64.9" r="4.6" fill="currentColor"/><circle cx="60.6" cy="88.4" r="4.6" fill="currentColor"/><circle cx="149.0" cy="100.2" r="4.6" fill="currentColor"/><circle cx="81.0" cy="123.8" r="4.6" fill="currentColor"/><circle cx="169.4" cy="135.6" r="4.6" fill="currentColor"/><circle cx="142.2" cy="159.1" r="4.6" fill="currentColor"/><circle cx="311.0" cy="53.1" r="4.6" fill="currentColor"/><circle cx="324.6" cy="53.1" r="4.6" fill="currentColor"/><circle cx="338.2" cy="53.1" r="4.6" fill="currentColor"/><circle cx="351.8" cy="53.1" r="4.6" fill="currentColor"/><circle cx="365.4" cy="53.1" r="4.6" fill="currentColor"/><circle cx="379.0" cy="53.1" r="4.6" fill="currentColor"/><circle cx="304.2" cy="64.9" r="4.6" fill="currentColor"/><circle cx="317.8" cy="64.9" r="4.6" fill="currentColor"/><circle cx="331.4" cy="64.9" r="4.6" fill="currentColor"/><circle cx="345.0" cy="64.9" r="4.6" fill="currentColor"/><circle cx="358.6" cy="64.9" r="4.6" fill="currentColor"/><circle cx="372.2" cy="64.9" r="4.6" fill="currentColor"/><circle cx="385.8" cy="64.9" r="4.6" fill="currentColor"/><circle cx="283.8" cy="76.7" r="4.6" fill="currentColor"/><circle cx="297.4" cy="76.7" r="4.6" fill="currentColor"/><circle cx="311.0" cy="76.7" r="4.6" fill="currentColor"/><circle cx="324.6" cy="76.7" r="4.6" fill="currentColor"/><circle cx="338.2" cy="76.7" r="4.6" fill="currentColor"/><circle cx="351.8" cy="76.7" r="4.6" fill="currentColor"/><circle cx="365.4" cy="76.7" r="4.6" fill="currentColor"/><circle cx="379.0" cy="76.7" r="4.6" fill="currentColor"/><circle cx="392.6" cy="76.7" r="4.6" fill="currentColor"/><circle cx="406.2" cy="76.7" r="4.6" fill="currentColor"/><circle cx="290.6" cy="88.4" r="4.6" fill="currentColor"/><circle cx="304.2" cy="88.4" r="4.6" fill="currentColor"/><circle cx="317.8" cy="88.4" r="4.6" fill="currentColor"/><circle cx="331.4" cy="88.4" r="4.6" fill="currentColor"/><circle cx="345.0" cy="88.4" r="4.6" fill="currentColor"/><circle cx="358.6" cy="88.4" r="4.6" fill="currentColor"/><circle cx="372.2" cy="88.4" r="4.6" fill="currentColor"/><circle cx="385.8" cy="88.4" r="4.6" fill="currentColor"/><circle cx="399.4" cy="88.4" r="4.6" fill="currentColor"/><circle cx="283.8" cy="100.2" r="4.6" fill="currentColor"/><circle cx="297.4" cy="100.2" r="4.6" fill="currentColor"/><circle cx="311.0" cy="100.2" r="4.6" fill="currentColor"/><circle cx="324.6" cy="100.2" r="4.6" fill="currentColor"/><circle cx="338.2" cy="100.2" r="4.6" fill="currentColor"/><circle cx="351.8" cy="100.2" r="4.6" fill="currentColor"/><circle cx="365.4" cy="100.2" r="4.6" fill="currentColor"/><circle cx="379.0" cy="100.2" r="4.6" fill="currentColor"/><circle cx="392.6" cy="100.2" r="4.6" fill="currentColor"/><circle cx="406.2" cy="100.2" r="4.6" fill="currentColor"/><circle cx="277.0" cy="112.0" r="4.6" fill="currentColor"/><circle cx="290.6" cy="112.0" r="4.6" fill="currentColor"/><circle cx="304.2" cy="112.0" r="4.6" fill="currentColor"/><circle cx="317.8" cy="112.0" r="4.6" fill="currentColor"/><circle cx="331.4" cy="112.0" r="4.6" fill="currentColor"/><circle cx="345.0" cy="112.0" r="4.6" fill="currentColor"/><circle cx="358.6" cy="112.0" r="4.6" fill="currentColor"/><circle cx="372.2" cy="112.0" r="4.6" fill="currentColor"/><circle cx="385.8" cy="112.0" r="4.6" fill="currentColor"/><circle cx="399.4" cy="112.0" r="4.6" fill="currentColor"/><circle cx="413.0" cy="112.0" r="4.6" fill="currentColor"/><circle cx="283.8" cy="123.8" r="4.6" fill="currentColor"/><circle cx="297.4" cy="123.8" r="4.6" fill="currentColor"/><circle cx="311.0" cy="123.8" r="4.6" fill="currentColor"/><circle cx="324.6" cy="123.8" r="4.6" fill="currentColor"/><circle cx="338.2" cy="123.8" r="4.6" fill="currentColor"/><circle cx="351.8" cy="123.8" r="4.6" fill="currentColor"/><circle cx="365.4" cy="123.8" r="4.6" fill="currentColor"/><circle cx="379.0" cy="123.8" r="4.6" fill="currentColor"/><circle cx="392.6" cy="123.8" r="4.6" fill="currentColor"/><circle cx="406.2" cy="123.8" r="4.6" fill="currentColor"/><circle cx="290.6" cy="135.6" r="4.6" fill="currentColor"/><circle cx="304.2" cy="135.6" r="4.6" fill="currentColor"/><circle cx="317.8" cy="135.6" r="4.6" fill="currentColor"/><circle cx="331.4" cy="135.6" r="4.6" fill="currentColor"/><circle cx="345.0" cy="135.6" r="4.6" fill="currentColor"/><circle cx="358.6" cy="135.6" r="4.6" fill="currentColor"/><circle cx="372.2" cy="135.6" r="4.6" fill="currentColor"/><circle cx="385.8" cy="135.6" r="4.6" fill="currentColor"/><circle cx="399.4" cy="135.6" r="4.6" fill="currentColor"/><circle cx="283.8" cy="147.3" r="4.6" fill="currentColor"/><circle cx="297.4" cy="147.3" r="4.6" fill="currentColor"/><circle cx="311.0" cy="147.3" r="4.6" fill="currentColor"/><circle cx="324.6" cy="147.3" r="4.6" fill="currentColor"/><circle cx="338.2" cy="147.3" r="4.6" fill="currentColor"/><circle cx="351.8" cy="147.3" r="4.6" fill="currentColor"/><circle cx="365.4" cy="147.3" r="4.6" fill="currentColor"/><circle cx="379.0" cy="147.3" r="4.6" fill="currentColor"/><circle cx="392.6" cy="147.3" r="4.6" fill="currentColor"/><circle cx="406.2" cy="147.3" r="4.6" fill="currentColor"/><circle cx="304.2" cy="159.1" r="4.6" fill="currentColor"/><circle cx="317.8" cy="159.1" r="4.6" fill="currentColor"/><circle cx="331.4" cy="159.1" r="4.6" fill="currentColor"/><circle cx="345.0" cy="159.1" r="4.6" fill="currentColor"/><circle cx="358.6" cy="159.1" r="4.6" fill="currentColor"/><circle cx="372.2" cy="159.1" r="4.6" fill="currentColor"/><circle cx="385.8" cy="159.1" r="4.6" fill="currentColor"/><circle cx="311.0" cy="170.9" r="4.6" fill="currentColor"/><circle cx="324.6" cy="170.9" r="4.6" fill="currentColor"/><circle cx="338.2" cy="170.9" r="4.6" fill="currentColor"/><circle cx="351.8" cy="170.9" r="4.6" fill="currentColor"/><circle cx="365.4" cy="170.9" r="4.6" fill="currentColor"/><circle cx="379.0" cy="170.9" r="4.6" fill="currentColor"/>
-        <text x="115" y="238" text-anchor="middle" font-size="22" fill="currentColor">0.3 ml</text>
-        <text x="115" y="262" text-anchor="middle" font-size="13" fill="currentColor" fill-opacity=".6">Air at sea level</text>
-        <text x="345" y="238" text-anchor="middle" font-size="22" fill="currentColor">about 5 ml</text>
-        <text x="345" y="262" text-anchor="middle" font-size="13" fill="currentColor" fill-opacity=".6">2.4 ATA, built-in breathing system</text>
-      </svg>
-      <figcaption class="f-cap"><b>Dissolved oxygen in plasma</b><i>Millilitres of oxygen per 100 ml of plasma. Each dot is roughly the same amount</i></figcaption>
-    </figure>
-    <div class="chright">
-    <p class="chlede">There are seven systems, from a single seat to a multiplace with airlock and medlock. Each one delivers oxygen through a built-in breathing system. Each one comes with an air compressor, an oxygen concentrator and an air cooler. These sit outside the chamber and need power, ventilation and access for servicing.</p>
-    <dl class="chspec">
-      <div><dt>Specified pressure</dt><dd>2.0, 2.4 or 3.0 ATA</dd></div>
-      <div><dt>Oxygen</dt><dd>95% as inhaled, through a built-in breathing system</dd></div>
-      <div><dt>Certification</dt><dd>3.0 ATA builds supplied as Class IIb medical devices under EU MDR</dd></div>
-      <div><dt>Capacity</dt><dd>One seat to multiplace, with airlock and medlock</dd></div>
-      <div><dt>Plant, every system</dt><dd>Air compressor, oxygen concentrator, air cooler</dd></div>
-    </dl>
-    <a class="go" href="chambers.html">All chambers &rarr;</a>
-    </div>
+<!-- chambers · flows on from the range photo: choose by seats -->
+<section class="chm pick">
+  <div class="lb">Find the right chamber</div>
+  <div class="seats">
+    <a href="chambers.html#single-seat"><b>One seat</b><i>Zeugma, Trojan, Petra, Oyster</i><span aria-hidden="true">&rarr;</span></a>
+    <a href="chambers.html#two-seats"><b>Two seats</b><i>Atlantis, Zeugma Panorama</i><span aria-hidden="true">&rarr;</span></a>
+    <a href="chambers.html#four-seats"><b>Four seats</b><i>Mediterranean, Mediterranean Plus</i><span aria-hidden="true">&rarr;</span></a>
+    <a href="chambers.html#clinical"><b>Four to twelve seats</b><i>Titan Omega, Titan Square</i><span aria-hidden="true">&rarr;</span></a>
   </div>
+  <div class="cta"><a class="act" href="chambers.html">See all chambers</a><a class="go" href="contact.html">Ask us which one suits you &rarr;</a></div>
 </section>
 
-<!-- 3 · the clinic and the people -->
-<section class="talk flip">
-  <div class="im"><img src="images/david-clinic.webp" alt="David Gumbleton at the clinic in Bath"></div>
-  <div>
-    <h3>We run our own hyperbaric clinic in&nbsp;Bath.</h3>
-    <p>Sessions run there every day. A research programme with the University of Bath starts there in January 2027.</p>
-    <p>David Gumbleton founded Thrive and runs the clinic. He was trained by the International Board of Undersea Medicine.</p>
-    <p>The same team advises on which chamber suits your purpose and trains your operators.</p>
-    <div class="cta">
-      <a href="clinic.html">The clinic &rarr;</a>
-      <a href="practice.html">About Thrive &rarr;</a>
-    </div>
-  </div>
-</section>
-
-<!-- 8b · insights -->
-<section class="set2 dkband" id="notes">
-  <div class="lb">Research</div>
-  <a href="notes.html"><span class="dia" aria-hidden="true"><svg viewBox="0 0 96 60" xmlns="http://www.w3.org/2000/svg">
-<path d="M2 52 H94" stroke="currentColor" fill="none" stroke-width="1" vector-effect="non-scaling-stroke"/>
-<path d="M8 52 L22 16 H62 L74 52" stroke="currentColor" fill="none" stroke-width="1" vector-effect="non-scaling-stroke"/>
-<path d="M62 16 V6" stroke="currentColor" fill="none" stroke-width="1" vector-effect="non-scaling-stroke" stroke-dasharray="2 3"/>
-<circle cx="62" cy="16" r="2.5" stroke="currentColor" fill="none" stroke-width="1" vector-effect="non-scaling-stroke"/>
-<path d="M22 56 H62" stroke="currentColor" fill="none" stroke-width="1" vector-effect="non-scaling-stroke"/><path d="M22 54 V58 M62 54 V58" stroke="currentColor" fill="none" stroke-width="1" vector-effect="non-scaling-stroke"/>
-</svg></span><span class="n">The evidence question</span><span class="d">The published research these chambers are built on. Dose, sessions and what moved.</span></a>
-  <a href="note-buying-guide.html"><span class="dia" aria-hidden="true"><svg viewBox="0 0 96 60" xmlns="http://www.w3.org/2000/svg">
-<path d="M6 24 H90" stroke="currentColor" fill="none" stroke-width="1" vector-effect="non-scaling-stroke"/>
-<circle cx="6" cy="24" r="3.4" stroke="currentColor" fill="none" stroke-width="1" vector-effect="non-scaling-stroke" fill="currentColor"/>
-<circle cx="27" cy="24" r="3.4" stroke="currentColor" fill="none" stroke-width="1" vector-effect="non-scaling-stroke"/><circle cx="48" cy="24" r="3.4" stroke="currentColor" fill="none" stroke-width="1" vector-effect="non-scaling-stroke"/>
-<circle cx="69" cy="24" r="3.4" stroke="currentColor" fill="none" stroke-width="1" vector-effect="non-scaling-stroke"/><circle cx="90" cy="24" r="3.4" stroke="currentColor" fill="none" stroke-width="1" vector-effect="non-scaling-stroke"/>
-<path d="M6 30 V44 M27 30 V38 M48 30 V44 M69 30 V38 M90 30 V44" stroke="currentColor" fill="none" stroke-width="1" vector-effect="non-scaling-stroke"/>
-<path d="M2 52 H94" stroke="currentColor" fill="none" stroke-width="1" vector-effect="non-scaling-stroke" stroke-dasharray="2 3"/>
-</svg></span><span class="n">The buying guide</span><span class="d">What you decide, in the order the decisions arrive: capacity, pressure, room, plant, operator.</span></a>
-  <a href="notes.html"><span class="dia" aria-hidden="true"><svg viewBox="0 0 96 60" xmlns="http://www.w3.org/2000/svg">
-<path d="M4 12 H58" stroke="currentColor" fill="none" stroke-width="1" vector-effect="non-scaling-stroke"/><path d="M4 8 V16 M58 8 V16" stroke="currentColor" fill="none" stroke-width="1" vector-effect="non-scaling-stroke"/>
-<path d="M4 30 H88" stroke="currentColor" fill="none" stroke-width="1" vector-effect="non-scaling-stroke"/><path d="M4 26 V34 M88 26 V34" stroke="currentColor" fill="none" stroke-width="1" vector-effect="non-scaling-stroke"/>
-<path d="M26 48 H70" stroke="currentColor" fill="none" stroke-width="1" vector-effect="non-scaling-stroke"/><path d="M26 44 V52 M70 44 V52" stroke="currentColor" fill="none" stroke-width="1" vector-effect="non-scaling-stroke"/>
-</svg></span><span class="n">The procurement question</span><span class="d">Certification at the medical level, and what each certificate governs.</span></a>
-  <a href="notes.html"><span class="dia" aria-hidden="true"><svg viewBox="0 0 96 60" xmlns="http://www.w3.org/2000/svg">
-<path d="M2 6 H94" stroke="currentColor" fill="none" stroke-width="1" vector-effect="non-scaling-stroke" stroke-dasharray="2 3"/>
-<path d="M2 48 H94" stroke="currentColor" fill="none" stroke-width="1" vector-effect="non-scaling-stroke"/>
-<rect x="10" y="26" width="34" height="22" stroke="currentColor" fill="none" stroke-width="1" vector-effect="non-scaling-stroke"/>
-<rect x="70" y="32" width="18" height="16" stroke="currentColor" fill="none" stroke-width="1" vector-effect="non-scaling-stroke"/>
-<path d="M44 38 H70" stroke="currentColor" fill="none" stroke-width="1" vector-effect="non-scaling-stroke"/>
-<path d="M8 48 V55 M20 48 V55 M32 48 V55 M44 48 V55" stroke="currentColor" fill="none" stroke-width="1" vector-effect="non-scaling-stroke"/>
-</svg></span><span class="n">The delivery question</span><span class="d">Why installations fail, and where the risk sits in a building.</span></a>
-  <a href="contact.html"><span class="dia" aria-hidden="true"><svg viewBox="0 0 96 60" xmlns="http://www.w3.org/2000/svg">
-<path d="M2 52 H94" stroke="currentColor" fill="none" stroke-width="1" vector-effect="non-scaling-stroke"/>
-<rect x="6"  y="34" width="12" height="18" stroke="currentColor" fill="none" stroke-width="1" vector-effect="non-scaling-stroke" fill="currentColor" fill-opacity=".55"/>
-<rect x="24" y="24" width="12" height="28" stroke="currentColor" fill="none" stroke-width="1" vector-effect="non-scaling-stroke" fill="currentColor" fill-opacity=".55"/>
-<rect x="42" y="30" width="12" height="22" stroke="currentColor" fill="none" stroke-width="1" vector-effect="non-scaling-stroke" fill="currentColor" fill-opacity=".55"/>
-<rect x="60" y="14" width="12" height="38" stroke="currentColor" fill="none" stroke-width="1" vector-effect="non-scaling-stroke"/>
-<rect x="78" y="20" width="12" height="32" stroke="currentColor" fill="none" stroke-width="1" vector-effect="non-scaling-stroke"/>
-<path d="M2 18 H94" stroke="currentColor" fill="none" stroke-width="1" vector-effect="non-scaling-stroke" stroke-dasharray="2 3"/>
-</svg></span><span class="n">Operating economics</span><span class="d">Utilisation, staffing, running costs and capital recovery, from our own clinic. In preparation.</span></a>
-</section>
-
-<!-- 5b · built to the medical standard -->
-<section class="talk dkband">
-  <div class="im" style="aspect-ratio:3/2"><img src="images/medical.webp" alt="Medical hyperbaric chamber door with its control screen and oxygen unit" width="1800" height="1200"></div>
-  <div>
-    <h3>Our 3.0 ATA chambers are Class IIb medical devices under EU&nbsp;MDR.</h3>
-    <p>The manufacturer holds EU MDR certification, and our 3.0 ATA systems are built and supplied as Class IIb medical devices. Wellness and hospital chambers are built on the same line and to the same pressure-vessel code. Certification is elected before production; it cannot be added afterwards.</p>
-    <p>We see the vessels at the factory in Istanbul before the cladding and plant go on. Buyers can visit the factory before they order.</p>
-    <dl class="lines">
-      <div><dt>Medical device</dt><dd>EU MDR 2017/745, Class IIb &middot; Kiwa, NB 1984 &middot; 1984-MDR-00067213</dd></div>
-      <div><dt>Quality system</dt><dd>ISO 13485 &middot; TC-75782</dd></div>
-      <div><dt>Pressure vessel</dt><dd>PED, notified body examination &middot; ASME U-stamp</dd></div>
-      <div><dt>Independent survey</dt><dd>T&uuml;rk Loydu</dd></div>
-      <div><dt>Gulf registration</dt><dd>Saudi FDA authorisation &middot; UAE MOHAP</dd></div>
-    </dl>
-    <div class="cta"><a href="contact.html">Medical systems and tenders &rarr;</a></div>
-  </div>
-</section>
-
-<!-- 2 · which one am I. The sector list and the project list said the same
-     thing twice, and only one of them carried photographs. Merged, so the
-     reader recognises a building like theirs rather than a category. -->
-<section class="field" id="projects">
+<!-- projects · three real installs -->
+<section class="field three" id="projects">
   <div class="lb">Projects</div>
 
-  <a class="fi a1" href="projects.html">
-    <div class="im"><img src="images/hero.jpg" alt="Four-seat chamber at the Brentford FC training facility"></div>
-    <h3>Brentford FC</h3>
-    <p><b>Elite sport</b> &middot; <i>Premier League training facility, London</i></p>
+  <a class="fi" href="projects.html">
+    <div class="im"><img src="images/hero-project.webp" alt="Single-seat hyperbaric chamber in a copper finish at Triplebond, The BoTree, Marylebone, London" loading="lazy"></div>
+    <h3>Triplebond at The BoTree</h3>
+    <p><b>Wellness and hospitality</b> &middot; <i>Marylebone, London</i></p>
   </a>
 
-  <a class="fi a2" href="projects.html">
-    <div class="im"><img src="images/puerto-rico.webp" alt="One-seat Zeugma chamber in a white finish, installed in a private home in Puerto Rico" loading="lazy" style="object-position:center 35%"></div>
-    <h3>Private residence</h3>
-    <p><b>Private residences</b> &middot; <i>Puerto Rico</i></p>
-  </a>
-
-  <a class="fi a3" href="projects.html">
-    <div class="im"><img src="images/botree-marylebone.jpg" alt="Chamber on the wellness floor at BoTree Marylebone"></div>
-    <h3>BoTree Marylebone</h3>
-    <p><b>Wellness and hospitality</b> &middot; <i>Hotel wellness floor, London</i></p>
-  </a>
-
-  <a class="fi a4" href="projects.html">
-    <div class="noplate"><span>Photography outstanding</span></div>
-    <h3>The Mark</h3>
-    <p><b>Wellness and hospitality</b> &middot; <i>Hotel spa with Augustinus Bader, New York</i></p>
-  </a>
-
-  <a class="fi a5" href="projects.html">
-    <div class="im"><img src="images/gallery-bath-clinic.webp" alt="Chamber in the treatment room at our clinic in Bath"></div>
-    <h3>[ clinic name ]</h3>
-    <p><b>Clinics and medical practices</b> &middot; <i>Our own clinic, Bath</i></p>
-  </a>
-
-  <a class="fi a6" href="projects.html">
+  <a class="fi" href="projects.html">
     <div class="im"><img src="images/santa-fe.webp" alt="Two-seat Atlantis chamber in a matt black finish, installed in a private home in Santa Fe" loading="lazy"></div>
     <h3>Private residence</h3>
     <p><b>Private residences</b> &middot; <i>Santa Fe</i></p>
   </a>
 
+  <a class="fi" href="projects.html">
+    <div class="im"><img src="images/puerto-rico.webp" alt="One-seat Zeugma chamber in a white finish, installed in a private home in Puerto Rico" loading="lazy" style="object-position:center 35%"></div>
+    <h3>Private residence</h3>
+    <p><b>Private residences</b> &middot; <i>Puerto Rico</i></p>
+  </a>
+
   <div class="ffoot"><a class="go" href="projects.html">All projects &rarr;</a></div>
 </section>
 
+<!-- the other pages, one line each -->
+<section class="more">
+  <a href="clinic.html"><b>Clinic</b><p>We run our own hyperbaric clinic in Bath.</p><span class="go">The clinic &rarr;</span></a>
+  <a href="notes.html"><b>Learn</b><p>The evidence behind the chambers and a guide to buying one.</p><span class="go">Learn &rarr;</span></a>
+  <a href="practice.html"><b>About</b><p>Who we are and how we supply a chamber.</p><span class="go">About Thrive &rarr;</span></a>
+</section>
 
-
-<!-- 9 · contact -->
-<section class="fin" id="contact">
-  <figure class="finfig">
-    <div class="im"><img src="images/home-hero.webp" alt="Installed chamber with its plant and services in the room"></div>
-    <figcaption class="f-cap"><b>The clinic, Bath</b><i>[ year ]</i></figcaption>
-  </figure>
+<!-- contact -->
+<section class="fin solo" id="contact">
   <div class="fintx">
-  <h3>Talk to our team</h3>
-  <p>We answer questions on protocols, the research and choosing a chamber. Visits to the clinic are by appointment.</p>
-  <div class="finrow">
-    <div><span class="k">Telephone</span><a class="v" href="tel:+447799772383">+44 779 977 2383</a></div>
-    <div><span class="k">The clinic</span><span class="v">The Foundry, Beehive Yard, Bath</span></div>
-    <div><span class="k">Visits</span><span class="v">Sit in a chamber and watch a session run, by appointment</span></div>
-    <div><span class="k">Running costs</span><span class="v">Our own clinic&rsquo;s figures, on request</span></div>
-  </div>
-  <div class="cta"><a class="act" href="contact.html">Contact us</a></div>
+    <h3>Talk to our team</h3>
+    <div class="finrow">
+      <div><span class="k">Telephone</span><a class="v" href="tel:+447799772383">+44 779 977 2383</a></div>
+      <div><span class="k">The clinic</span><span class="v">The Foundry, Beehive Yard, Bath</span></div>
+    </div>
+    <div class="cta"><a class="act" href="contact.html">Contact us</a></div>
   </div>
 </section>
 
@@ -786,7 +705,7 @@ footer img.flogo{display:block;width:auto;height:32px;object-fit:contain;margin-
   <div><img class="flogo" src="images/logo-original.png" alt="Thrive Hyperbaric" width="1000" height="279">
     <p>Unit F3, The Foundry, Beehive Yard,<br>Walcot Street, Bath BA1 5BT</p></div>
   <div><span class="h">Pages</span>
-    <a href="chambers.html">Chambers</a><a href="clinic.html">Clinic</a><a href="notes.html">Research</a><a href="practice.html">About</a><a href="projects.html">Projects</a></div>
+    <a href="chambers.html">Chambers</a><a href="clinic.html">Clinic</a><a href="notes.html">Learn</a><a href="practice.html">About</a><a href="projects.html">Projects</a></div>
   <div><span class="h">Contact</span>
     <a href="tel:+447799772383">+44 779 977 2383</a>
     <a href="mailto:hello@thrivehyperbaric.com">hello@thrivehyperbaric.com</a>
