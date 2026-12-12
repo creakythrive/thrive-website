@@ -686,6 +686,13 @@ footer img.flogo{display:block;width:auto;height:32px;object-fit:contain;margin-
   .main3,.sg{grid-template-columns:1fr;gap:40px}
   .every ul{grid-template-columns:1fr 1fr}
 }
+.plant2 .plantg{display:grid;grid-template-columns:minmax(0,.42fr) minmax(0,.58fr);gap:clamp(24px,4vw,64px);align-items:start}
+.plant2 .plantg ul{max-width:none}
+.others .ocat{font-size:15px;font-weight:400;color:var(--ink-30);margin:clamp(26px,4vh,40px) 0 0;padding-bottom:10px;border-bottom:1px solid var(--hair)}
+.others .ogrid{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:1000px){.others .ogrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.plant2 .plantg{grid-template-columns:1fr}}
+@media(max-width:640px){.others .ogrid{grid-template-columns:1fr}}
 </style></head><body>
 <nav>
   <a class="id" href="index.html"><img src="images/logo-original.png" alt="Thrive Hyperbaric" width="1000" height="279"></a>
@@ -746,13 +753,9 @@ footer img.flogo{display:block;width:auto;height:32px;object-fit:contain;margin-
 </section>
 
 <section class="rng">
-<section class="grp others" id="other"><div class="ghd"><h2>Other chambers</h2></div><div class="ogrid"><article class="ch">
+<section class="grp others" id="other"><div class="ghd"><h2>Other chambers</h2></div><h3 class="ocat">One seat</h3><div class="ogrid"><article class="ch">
   <div class="chx">
     <div class="oph"><img src="images/other-granada.webp" alt="The leather seat inside a Granada, with its oxygen mask and tablet arm" loading="lazy" style="object-position:center 40%"></div><h3>Granada</h3><p>The most comfortable and spacious single seat in the range. The round window is beside the seat.</p>
-  </div>
-</article><article class="ch">
-  <div class="chx">
-    <div class="oph"><img src="images/other-granada-2-seater.webp" alt="Granada 2 seater with two people seated behind its two large side windows" loading="lazy"></div><h3>Granada 2 seater</h3><p>Two seats side by side, each with its own large window.</p>
   </div>
 </article><article class="ch">
   <div class="sk"><span>Sketch to follow</span></div>
@@ -784,6 +787,10 @@ footer img.flogo{display:block;width:auto;height:32px;object-fit:contain;margin-
     <dl class="sked"><div><dt>Specified pressure</dt><dd>Hyperbaric, or hyperbaric and hypobaric to specification</dd></div><div><dt>Oxygen</dt><dd>93% as inhaled, through a built-in breathing system</dd></div><div><dt>Capacity</dt><dd>One seat</dd></div><div><dt>System weight</dt><dd>1,670 kg with all equipment</dd></div><div><dt>Chamber envelope</dt><dd>2,834 &#215; 1,751 &#215; 1,388 mm</dd></div><div><dt>Plant envelope</dt><dd>[ n ] cabinets, largest [ mm ]. Separable, up to 15 m of pipework.</dd></div></dl>
     <p class="cite"><span class="pend">Photographs &middot; PDF</span><span>Technical pack, on request &middot; <a href="#contact">ask</a></span></p>
   </div>
+</article></div><h3 class="ocat">Two seats</h3><div class="ogrid"><article class="ch">
+  <div class="chx">
+    <div class="oph"><img src="images/other-granada-2-seater.webp" alt="Granada 2 seater with two people seated behind its two large side windows" loading="lazy"></div><h3>Granada 2 seater</h3><p>Two seats side by side, each with its own large window.</p>
+  </div>
 </article><article class="ch">
   <div class="sk"><span>Sketch to follow</span></div>
   <div class="views">
@@ -804,7 +811,7 @@ footer img.flogo{display:block;width:auto;height:32px;object-fit:contain;margin-
     <dl class="sked"><div><dt>Specified pressure</dt><dd>2.0, 2.4 or 3.0 ATA</dd></div><div><dt>Oxygen</dt><dd>93% as inhaled, through a built-in breathing system</dd></div><div><dt>Capacity</dt><dd>Two seats</dd></div><div><dt>System weight</dt><dd>1,812 to 1,967 kg with all equipment</dd></div><div><dt>Chamber envelope</dt><dd>[ length &#215; width &#215; height ]</dd></div><div><dt>Plant envelope</dt><dd>[ n ] cabinets, largest [ mm ]. Separable, up to 15 m of pipework.</dd></div></dl>
     <p class="cite"><span class="pend">Photographs &middot; PDF</span><span>Technical pack, on request &middot; <a href="#contact">ask</a></span></p>
   </div>
-</article><article class="ch">
+</article></div><h3 class="ocat">Hospital multiplace</h3><div class="ogrid"><article class="ch">
   <div class="sk"><span>Sketch to follow</span></div>
   <div class="views">
     <figure class="vmain"><div class="vp"><span>Main view</span></div><figcaption class="f-cap"><i>[ place ], [ year ] &middot; Manufacturer&rsquo;s photograph</i></figcaption></figure>
@@ -819,12 +826,20 @@ footer img.flogo{display:block;width:auto;height:32px;object-fit:contain;margin-
 
 <section class="plant2">
   <div class="lb">The plant</div>
-  <ul>
-    <li>A single-seat chamber runs from three cabinets: an air compressor, an oxygen concentrator and an air cooler.</li>
-    <li>Each extra seat adds an oxygen concentrator.</li>
-    <li>The plant can stand in another room, up to 15&nbsp;m of pipework away.</li>
-  </ul>
-  <a class="go" href="contact.html">Ask for the technical pack &rarr;</a>
+  <div class="plantg">
+    <figure class="plantfig">
+      <img src="images/zeugma-plant-set.png" alt="Line drawing of a Zeugma chamber beside its three plant cabinets" loading="lazy">
+      <figcaption class="f-cap"><i>A Zeugma and its three plant cabinets &middot; Manufacturer&rsquo;s drawing</i></figcaption>
+    </figure>
+    <div>
+      <ul>
+        <li>A single-seat chamber runs from three cabinets: an air compressor, an oxygen concentrator and an air cooler.</li>
+        <li>Each extra seat adds an oxygen concentrator.</li>
+        <li>The plant can stand in another room, up to 15&nbsp;m of pipework away.</li>
+      </ul>
+      <a class="go" href="contact.html">Ask for the technical pack &rarr;</a>
+    </div>
+  </div>
 </section>
 
 <section class="chm">
