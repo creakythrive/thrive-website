@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chambers - Thrive Hyperbaric</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon.ico" sizes="any"><link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="description" content="Fifteen systems, single seat to twelve: pressure, oxygen delivery, EU MDR Class IIb medical builds, system weight and plant.">
+<meta name="description" content="Hyperbaric chambers for one, two or four people: the Zeugma, Atlantis and Mediterranean, specialist systems, and what every chamber includes.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -653,6 +653,39 @@ footer img.flogo{display:block;width:auto;height:32px;object-fit:contain;margin-
 @media(max-width:860px){.rng .grp:not(.others) .ch{grid-template-columns:1fr}}
 .vp.vimg{border:0;overflow:hidden;background:#E9EBEC}
 .vp.vimg img{width:100%;height:100%;object-fit:cover;display:block}
+
+/* chambers page layout, Dec 2026 */
+.ix{padding-bottom:clamp(24px,4vh,44px)}
+.main3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.4vw,36px);padding:0 var(--m) clamp(48px,8vh,96px)}
+.mc{display:block;text-decoration:none;color:var(--ink)}
+.mc .ph{aspect-ratio:4/5;overflow:hidden;background:#E9EBEC}
+.mc .ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}
+.mc:hover .ph img{transform:scale(1.02)}
+.mc .k,.spec3 .k{display:block;margin-top:18px;font-size:14px;color:var(--ink-30)}
+.mc h2{font-size:clamp(26px,2.6vw,38px);font-weight:400;letter-spacing:-.035em;line-height:1.1;margin-top:4px}
+.mc p{margin-top:8px;font-size:17px;line-height:1.5;color:var(--ink-50);max-width:26em}
+.mc .go{margin-top:16px}
+.every,.spec3,.plant2,.ask2{padding:clamp(44px,7vh,84px) var(--m);border-top:1px solid var(--hair)}
+.every .lb,.spec3 .lb,.plant2 .lb{display:block;margin-bottom:clamp(18px,3vh,30px)}
+.every ul{list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(16px,2vw,30px)}
+.every li{font-size:16.5px;line-height:1.45;border-top:1px solid var(--hair);padding-top:14px}
+.every li b{display:block;font-weight:400;font-size:14px;color:var(--ink-30);margin-bottom:6px}
+.sg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.4vw,36px)}
+.sg>div{border-top:1px solid var(--hair);padding-top:4px}
+.spec3 h3{font-size:clamp(21px,1.9vw,26px);font-weight:400;letter-spacing:-.026em;margin-top:4px}
+.spec3 p{margin-top:8px;font-size:16px;line-height:1.55;color:var(--ink-50);max-width:28em}
+.rng .grp.others{border-top:1px solid var(--hair)}
+.plant2 ul{list-style:none;border-top:1px solid var(--hair);max-width:900px}
+.plant2 li{padding:14px 0;border-bottom:1px solid var(--hair);font-size:17px;line-height:1.5}
+.plant2 .go{margin-top:22px}
+.ask2 h2{font-size:clamp(28px,3.2vw,46px);font-weight:400;letter-spacing:-.034em;line-height:1.12}
+.ask2 p{margin-top:12px;font-size:18px;line-height:1.55;color:var(--ink-50);max-width:32em}
+.ask2 .cta{margin-top:clamp(24px,4vh,36px)}
+@media(max-width:1000px){.every ul{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:860px){
+  .main3,.sg{grid-template-columns:1fr;gap:40px}
+  .every ul{grid-template-columns:1fr 1fr}
+}
 </style></head><body>
 <nav>
   <a class="id" href="index.html"><img src="images/logo-original.png" alt="Thrive Hyperbaric" width="1000" height="279"></a>
@@ -667,71 +700,52 @@ footer img.flogo{display:block;width:auto;height:32px;object-fit:contain;margin-
 <section class="ix">
   <div class="ixs">
     <h1>Chambers</h1>
-    <p>Fifteen systems, from a single seat to twelve, and from 6.0 ATA down to the equivalent of 8,000&nbsp;m. The 3.0 ATA builds are Class IIb medical devices under EU&nbsp;MDR.</p>
+    <p>Hyperbaric chambers for one, two or four people.</p>
   </div>
 </section>
 
-<section class="idx">
-  <a href="#single-seat"><span>One seat</span>Zeugma</a>
-  <a href="#two-seats"><span>Two seats</span>Atlantis</a>
-  <a href="#four-seats"><span>Four seats</span>Mediterranean</a>
-  <a href="#clinical"><span>Four to twelve seats</span>Titan Square</a>
-  <a href="#multibaric"><span>Hyperbaric and hypobaric</span>Tampa</a>
-  <a href="#altitude"><span>Altitude</span>Apex</a>
-  <a href="#other"><span>Other chambers</span>Granada, Trojan, Petra and more</a>
+<section class="main3">
+  <a class="mc" id="single-seat" href="zeugma.html">
+    <div class="ph"><img src="images/zeugma-hero.webp" alt="Zeugma single-seat hyperbaric chamber" style="object-position:center 60%"></div>
+    <span class="k">One seat</span><h2>Zeugma</h2>
+    <p>For clinics and private homes.</p>
+    <span class="go">See the Zeugma &rarr;</span>
+  </a>
+  <a class="mc" id="two-seats" href="contact.html">
+    <div class="ph"><img src="images/santa-fe.webp" alt="Atlantis two-seat chamber in a private home in Santa Fe"></div>
+    <span class="k">Two seats</span><h2>Atlantis</h2>
+    <p>Another person can share the session.</p>
+    <span class="go">Ask about the Atlantis &rarr;</span>
+  </a>
+  <a class="mc" id="four-seats" href="contact.html">
+    <div class="ph"><img src="images/brentford.webp" alt="Mediterranean Plus four-seat chamber at Brentford FC" style="object-position:55% center"></div>
+    <span class="k">Four seats</span><h2>Mediterranean</h2>
+    <p>For clinics and elite sports clubs. Also built as the Mediterranean Plus, with one more module.</p>
+    <span class="go">Ask about the Mediterranean &rarr;</span>
+  </a>
+</section>
+
+<section class="every">
+  <div class="lb">Every chamber</div>
+  <ul>
+    <li><b>Pressure</b>2.0 or 2.4 ATA, or 3.0 ATA as a certified medical device</li>
+    <li><b>Oxygen</b>93% as inhaled, through a built-in breathing system</li>
+    <li><b>Air breaks</b>Automatic, so the mask stays on</li>
+    <li><b>Finish</b>Any RAL colour, automotive finish or wrap design</li>
+    <li><b>Build time</b>6 to 8 weeks</li>
+  </ul>
+</section>
+
+<section class="spec3">
+  <div class="lb">Specialist systems</div>
+  <div class="sg">
+    <div id="multibaric"><span class="k">Hyperbaric and hypobaric</span><h3>Tampa</h3><p>Runs to 2.4 ATA and down to the equivalent of 8,000&nbsp;m. A magnetic rowing machine is standard.</p></div>
+    <div id="altitude"><span class="k">Altitude</span><h3>Apex</h3><p>A seated chamber that goes down to the equivalent of 8,000&nbsp;m.</p></div>
+    <div id="clinical"><span class="k">Four to twelve seats</span><h3>Titan Square</h3><p>A multiplace chamber in a rectangular shell, for hospitals and clinics.</p></div>
+  </div>
 </section>
 
 <section class="rng">
-  
-  <section class="grp" id="single-seat"><div class="ghd"><h2>Single seat</h2><span>Hyperbaric</span></div><article class="ch">
-  <div class="views">
-    <figure class="vmain"><div class="vp vimg"><img src="images/zeugma-hero.webp" alt="Zeugma single-seat chamber" loading="lazy" style="object-position:center 60%"></div></figure>
-    </div>
-  <div class="chx">
-    <h3><a href="zeugma.html">Zeugma</a></h3><p>Three modules on a 1,988 mm shell. The system most often specified for a consulting room or a private house.</p><p><a class="go" href="zeugma.html">See the Zeugma &rarr;</a></p>
-    <dl class="sked"><div><dt>Pressure</dt><dd>2.0 or 2.4 ATA &middot; 3.0 ATA medical, EU MDR Class IIb</dd></div><div><dt>Seats</dt><dd>One seat</dd></div></dl>
-  </div>
-</article></section><section class="grp" id="two-seats"><div class="ghd"><h2>Two seats</h2><span>Hyperbaric</span></div><article class="ch">
-  <div class="views">
-    <figure class="vmain"><div class="vp vimg"><img src="images/santa-fe.webp" alt="Atlantis two-seat chamber in a private home in Santa Fe" loading="lazy" style="object-position:center"></div></figure>
-    </div>
-  <div class="chx">
-    <h3>Atlantis</h3><p>Four modules, two seats, in a shorter shell than the length of two single-seat systems.</p>
-    <dl class="sked"><div><dt>Pressure</dt><dd>2.0 or 2.4 ATA &middot; 3.0 ATA medical, EU MDR Class IIb</dd></div><div><dt>Seats</dt><dd>Two seats</dd></div></dl>
-  </div>
-</article></section><section class="grp" id="four-seats"><div class="ghd"><h2>Four seats</h2><span>Hyperbaric multiplace</span></div><article class="ch">
-  <div class="views">
-    <figure class="vmain"><div class="vp vimg"><img src="images/brentford.webp" alt="Mediterranean Plus at Brentford FC" loading="lazy" style="object-position:55% center"></div></figure>
-    </div>
-  <div class="chx">
-    <h3>Mediterranean</h3><p>Five modules, four seats on individual masks. For clinics and elite sports clubs. Installed at Brentford FC in 2026.</p>
-    <dl class="sked"><div><dt>Pressure</dt><dd>2.0 or 2.4 ATA &middot; 3.0 ATA medical, EU MDR Class IIb</dd></div><div><dt>Seats</dt><dd>Four seats</dd></div><div><dt>Mediterranean Plus</dt><dd>One more module, with three more acrylic windows and more legroom. 4,080 mm long, and the plant is doubled.</dd></div></dl>
-  </div>
-</article></section><section class="grp" id="multibaric"><div class="ghd"><h2>Hyperbaric and hypobaric</h2><span>Multibaric</span></div><article class="ch">
-  <div class="views">
-    <figure class="vmain"><div class="vp"><span>Main view</span></div><figcaption class="f-cap"><i>[ place ], [ year ] &middot; Manufacturer&rsquo;s photograph</i></figcaption></figure>
-    </div>
-  <div class="chx">
-    <h3>Tampa</h3><p>Runs to 2.4 ATA and down to 0.356 ATM, the equivalent of 8,000 m. A magnetic rowing machine is standard.</p>
-    <dl class="sked"><div><dt>Pressure</dt><dd>2.4 ATA &middot; 0.356 ATM, 8,000 m</dd></div><div><dt>Seats</dt><dd>One seat</dd></div></dl>
-  </div>
-</article></section><section class="grp" id="altitude"><div class="ghd"><h2>Altitude</h2><span>Hypobaric</span></div><article class="ch">
-  <div class="views">
-    <figure class="vmain"><div class="vp"><span>Main view</span></div><figcaption class="f-cap"><i>[ place ], [ year ] &middot; Manufacturer&rsquo;s photograph</i></figcaption></figure>
-    </div>
-  <div class="chx">
-    <h3>Apex</h3><p>Descends to 0.356 ATM, the equivalent of 8,000 m. The shell tilts on a ram to open.</p>
-    <dl class="sked"><div><dt>Pressure</dt><dd>0.356 ATM, 8,000 m</dd></div><div><dt>Seats</dt><dd>One seat</dd></div></dl>
-  </div>
-</article></section><section class="grp" id="clinical"><div class="ghd"><h2>Four to twelve seats</h2><span>Clinical multiplace</span></div><article class="ch">
-  <div class="views">
-    <figure class="vmain"><div class="vp"><span>Main view</span></div><figcaption class="f-cap"><i>[ place ], [ year ] &middot; Manufacturer&rsquo;s photograph</i></figcaption></figure>
-    </div>
-  <div class="chx">
-    <h3>Titan Square</h3><p>Four to twelve seats in a rectangular shell, for rooms that suit a square plan.</p>
-    <dl class="sked"><div><dt>Pressure</dt><dd>6.0 ATA</dd></div><div><dt>Seats</dt><dd>4+2 to 12+2 seats</dd></div></dl>
-  </div>
-</article></section>
 <section class="grp others" id="other"><div class="ghd"><h2>Other chambers</h2></div><div class="ogrid"><article class="ch">
   <div class="chx">
     <div class="oph"><img src="images/other-granada.webp" alt="The leather seat inside a Granada, with its oxygen mask and tablet arm" loading="lazy" style="object-position:center 40%"></div><h3>Granada</h3><p>The most comfortable and spacious single seat in the range. The round window is beside the seat.</p>
@@ -803,28 +817,16 @@ footer img.flogo{display:block;width:auto;height:32px;object-fit:contain;margin-
 </article></div></section>
 </section>
 
-<section class="plant">
-  <div class="lb">Plant<i>What stands outside the chamber</i></div>
-  <div class="plantg">
-    <figure class="plantfig">
-      <img src="images/petra-components.png" alt="Air cooler, air compressor, oxygen concentrator and hyperbaric chamber, drawn to one scale">
-      <figcaption class="f-cap"><b>The set, to one scale</b><i>Air cooler, air compressor, oxygen concentrator, chamber &middot; Petra shown &middot; Manufacturer&rsquo;s drawing</i></figcaption>
-    </figure>
-    <div>
-      <p>Three cabinets on a single-seat system: an air compressor, an oxygen concentrator and an air cooler. A fourth is added from four seats up, and a fifth on multibaric systems.</p>
-      <p>One oxygen concentrator per seat. Above four seats the compressor, cooler and dryer double.</p>
-      <p>None of it has to stand in the treatment room. Up to 15 m of pipework separates the plant from the chamber. That is a run length, not a radius: once it goes up a wall and along a ceiling it is nearer 10 m across a plan. A cupboard, a store or an adjacent room will usually do.</p>
-      <p>The figures on each system are the envelope: enough to put the right shape on a plan. Loading, heat, ventilation, supply and the installation route are in the technical pack. We send it on request.</p>
-    </div>
-  </div>
+<section class="plant2">
+  <div class="lb">The plant</div>
+  <ul>
+    <li>A single-seat chamber runs from three cabinets: an air compressor, an oxygen concentrator and an air cooler.</li>
+    <li>Each extra seat adds an oxygen concentrator.</li>
+    <li>The plant can stand in another room, up to 15&nbsp;m of pipework away.</li>
+  </ul>
+  <a class="go" href="contact.html">Ask for the technical pack &rarr;</a>
 </section>
 
-<div class="rec-line" id="contact">
-  <p>Ask for the technical pack on any system. It covers the loadings, the services and the installation route.</p>
-  <a href="contact.html">Contact &rarr;</a>
-</div>
-
-<!-- terms (moved from the home page) -->
 <section class="chm">
   <div class="lb">Terms</div>
   <dl class="chspec" style="max-width:56em">
@@ -836,6 +838,11 @@ footer img.flogo{display:block;width:auto;height:32px;object-fit:contain;margin-
   </dl>
 </section>
 
+<section class="ask2">
+  <h2>Not sure which chamber?</h2>
+  <p>Tell us who will use it and where it will go. We&rsquo;ll suggest one and lay out the room.</p>
+  <div class="cta"><a class="act" href="contact.html">Contact us</a></div>
+</section>
 
 <footer>
   <div><img class="flogo" src="images/logo-original.png" alt="Thrive Hyperbaric" width="1000" height="279">
